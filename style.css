@@ -111,3 +111,9 @@ footer{border-top:1px solid var(--ink);background:rgba(243,246,250,.9);padding:1
   *{transition:none!important}
   .wave{animation:none;stroke-dashoffset:0}
 }
+
+/* Fond : orbites autour d'une planète, satellite, profil d'aile et lignes de courant */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 900 700%27 fill=%27none%27 stroke-linecap=%27round%27%3E%0A%3Cg stroke=%27%231D4ED8%27 stroke-opacity=%27.28%27 stroke-width=%271.5%27%3E%0A%3Ccircle cx=%27760%27 cy=%27640%27 r=%27330%27/%3E%0A%3Ccircle cx=%27760%27 cy=%27640%27 r=%27250%27 stroke-dasharray=%272 8%27/%3E%0A%3Cellipse cx=%27760%27 cy=%27640%27 rx=%27470%27 ry=%27400%27 transform=%27rotate(-20 760 640)%27 stroke-dasharray=%2710 8%27/%3E%0A%3Cellipse cx=%27760%27 cy=%27640%27 rx=%27620%27 ry=%27520%27 transform=%27rotate(-20 760 640)%27 stroke-dasharray=%2710 8%27/%3E%0A%3Cpath d=%27M40 120 C70 82 190 74 320 108 C240 138 120 150 40 120 Z%27/%3E%0A%3Cpath d=%27M10 70 C140 40 300 50 420 90 M10 100 C120 80 260 80 400 120 M10 180 C140 200 280 190 420 150 M10 215 C150 250 300 230 440 175%27 stroke-opacity=%27.18%27/%3E%0A%3C/g%3E%0A%3Cg stroke=%27%23D9382F%27 stroke-opacity=%27.45%27 stroke-width=%271.5%27%3E%0A%3Ccircle cx=%27783%27 cy=%27232%27 r=%277%27 fill=%27%23D9382F%27 fill-opacity=%27.55%27/%3E%0A%3Cpath d=%27M783 232 L828 196 M828 196 L840 180%27 /%3E%0A%3C/g%3E%0A%3C/svg%3E") right bottom / min(1000px,130vw) no-repeat;
+}
